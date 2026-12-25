@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="54d1d248-20da-4910-bff9-221f61de597e" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000213830682725" />
+      <entry key="S5" value="1.0400780965451397" />
+      <entry key="S10" value="1.840899932524494" />
+      <entry key="S30" value="8.936497438336804" />
+      <entry key="S60" value="15.290084375106868" />
+      <entry key="M2" value="20.250594367036676" />
+      <entry key="M5" value="24.084487539143964" />
+      <entry key="M10" value="26.166708053495725" />
+      <entry key="M15" value="27.93159888914805" />
+      <entry key="M30" value="32.2308713246297" />
+      <entry key="H1" value="38.190164359878274" />
+      <entry key="H2" value="50.05693020989333" />
+      <entry key="H4" value="67.70255855058373" />
+      <entry key="D1" value="100.05953803162694" />
+      <entry key="W1" value="108.48525772111942" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="8.649284780250737E-177" />
+      <entry key="S10" value="9.38028633425986E-89" />
+      <entry key="S30" value="5.4607995681065355E-30" />
+      <entry key="S60" value="3.0929825748535448E-15" />
+      <entry key="M2" value="7.719165209899035E-8" />
+      <entry key="M5" value="0.0021558846467258155" />
+      <entry key="M10" value="0.06561274260784802" />
+      <entry key="M15" value="0.2049262052523824" />
+      <entry key="M30" value="0.643309215381002" />
+      <entry key="H1" value="1.2573601285337213" />
+      <entry key="H2" value="2.2976457910230326" />
+      <entry key="H4" value="3.726172837343685" />
+      <entry key="D1" value="6.241958754292952" />
+      <entry key="W1" value="6.884840070522147" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9138314502294005" />
+      <entry key="MS500" value="0.9821395952633915" />
+      <entry key="S2" value="0.9955201175947807" />
+      <entry key="S5" value="1.0356116243268432" />
+      <entry key="S10" value="1.8214011806456385" />
+      <entry key="S30" value="8.888389013140634" />
+      <entry key="S60" value="15.248056866351154" />
+      <entry key="M2" value="20.222588652078024" />
+      <entry key="M5" value="24.073273459500292" />
+      <entry key="M10" value="26.22506650717177" />
+      <entry key="M15" value="28.13141212181483" />
+      <entry key="M30" value="32.871325210716996" />
+      <entry key="H1" value="39.44586434894399" />
+      <entry key="H2" value="52.35344353395194" />
+      <entry key="H4" value="71.42792279125075" />
+      <entry key="D1" value="106.30128683438338" />
+      <entry key="W1" value="115.37006500266607" />
+    </decayedShown>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="3.2.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: true
+}</component>
+  <component name="ProjectId" id="3NxUIaDvWQA6TfmkFhx0YE1Kd1t" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "C/C++ File.main.c.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "cmake.workspace.lastReloadFailed": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "rider.solution.caches.last.open.build": "CL-263.9005.122",
+    "rider.solution.caches.last.open.time": "1798188139285"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="main.c" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="untitled" TARGET_NAME="main.c" CONFIG_NAME="main.c">
+      <option name="sourceFile" value="C:\Users\D E L L\CLionProjects\cTact\main.c" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.main.c&quot;
+      },
+      &quot;second&quot;: &quot;2e40cf3e-eeb5-4b6c-b7d4-749915611ea4&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 5
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="54d1d248-20da-4910-bff9-221f61de597e" name="Changes" comment="" />
+      <created>1798188132550</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798188132550</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
